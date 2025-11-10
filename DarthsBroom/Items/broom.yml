@@ -1,0 +1,30 @@
+broom:
+  Id: STICK
+  Attributes:
+    MainHand:
+      AttackSpeed: +100 ADD
+      Scale: +0.1
+    OffHand:
+      MovementSpeed: +0.05 ADD
+      Scale: +0.1
+  Display: <gold>Broom</gold>
+  Lore:
+    - <white>
+    - <yellow><italic>Causes you to have Marisa Hitbox</italic></yellow>
+    - <white>
+    - <dark_grey>Made by Vũ Felix</dark_grey>
+  Options:
+    Repairable: true
+    Unbreakable: true
+    HideFlags: false
+    PreventStacking: true
+    ItemModel: minecraft:broom
+  Skills:
+  - cancelEvent ~onAttack
+  - damage{a=1.5;preventimmunity=true} @target ~onAttack
+  - sound{sound=catlean:first-launch;volume=1.2}  @self ~onPickup
+  - particles{particle=cloud;a=1;hs=0.0;vs=0.0;y=0.0;s=0.1;useEyeLocation=true;yOffset=-0.7;forwardOffset=-1} @self ~onTimer:1 ?equipslot{slot=OFFHAND}
+ 
+ 
+
+
